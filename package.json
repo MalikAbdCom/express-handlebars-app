@@ -1,0 +1,15 @@
+{
+  "name": "express-handlebars-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Starter project using Express.js with Handlebars",
+  "main": "src/app.js",
+  "scripts": {
+    "dev": "node --watch src/app.js",
+    "start": "node src/app.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "express-handlebars": "^8.0.3"
+  }
+}

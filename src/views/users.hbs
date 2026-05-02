@@ -1,0 +1,25 @@
+<section class="page-header">
+  <p class="eyebrow">Directory</p>
+  <h1>{{heading}}</h1>
+  <p class="lead">{{description}}</p>
+</section>
+
+<section class="content-section">
+  <form class="toolbar" action="/users" method="get" data-loading-form data-loading-message="Searching users...">
+    <input type="search" name="q" value="{{search}}" placeholder="Cari nama, email, atau company" />
+    <button type="submit" data-loading-button>Search</button>
+  </form>
+</section>
+
+<section class="grid three-columns">
+  {{#if hasUsers}}
+    {{#each users}}
+      {{> user-card}}
+    {{/each}}
+  {{else}}
+    <article class="card empty-state">
+      <h3>Tidak ada user</h3>
+      <p>Coba ubah kata kunci pencarian.</p>
+    </article>
+  {{/if}}
+</section>

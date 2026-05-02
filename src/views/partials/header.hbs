@@ -1,0 +1,10 @@
+<header class="site-header">
+  <div class="brand">
+    <a href="/">{{siteTitle}}</a>
+  </div>
+  <nav class="site-nav">
+    {{#each navigation}}
+      <a class="{{#if (isActive ../currentPath href)}}is-active{{/if}}" href="{{href}}">{{label}}</a>
+    {{/each}}
+  </nav>
+</header>

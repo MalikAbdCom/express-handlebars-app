@@ -1,0 +1,31 @@
+<section class="page-header">
+  <p class="eyebrow">User Detail</p>
+  <h1>{{heading}}</h1>
+  <p class="lead">{{description}}</p>
+</section>
+
+<section class="detail-card">
+  <div>
+    <h2>Contact</h2>
+    <p><strong>Email:</strong> {{user.email}}</p>
+    <p><strong>Phone:</strong> {{user.phone}}</p>
+    <p><strong>Website:</strong> {{user.website}}</p>
+  </div>
+  <div>
+    <h2>Company</h2>
+    <p><strong>Name:</strong> {{user.company.name}}</p>
+    <p><strong>Catchphrase:</strong> {{user.company.catchPhrase}}</p>
+    <p><strong>City:</strong> {{user.address.city}}</p>
+  </div>
+</section>
+
+<section class="content-section">
+  <div class="section-heading">
+    <h2>Recent Posts</h2>
+  </div>
+  <div class="grid two-columns">
+    {{#each posts}}
+      {{> post-card}}
+    {{/each}}
+  </div>
+</section>

@@ -1,0 +1,37 @@
+<section class="page-header">
+  <p class="eyebrow">Data Route</p>
+  <h1>{{heading}}</h1>
+  <p class="lead">{{description}}</p>
+</section>
+
+<section class="content-section">
+  <form class="toolbar" action="/posts" method="get" data-loading-form data-loading-message="Searching posts...">
+    <input type="search" name="q" value="{{search}}" placeholder="Cari title atau isi post" />
+    <button type="submit" data-loading-button>Search</button>
+  </form>
+</section>
+
+<section class="grid two-columns">
+  {{#if hasPosts}}
+    {{#each posts}}
+      {{> post-card}}
+    {{/each}}
+  {{else}}
+    <article class="card empty-state">
+      <h3>Tidak ada post</h3>
+      <p>Coba ubah kata kunci pencarian.</p>
+    </article>
+  {{/if}}
+</section>
+
+<section class="content-section pagination-bar">
+  <p>Page {{pagination.page}} of {{pagination.totalPages}}</p>
+  <div class="pagination-links">
+    {{#if pagination.hasPrev}}
+      <a href="{{pagination.prevHref}}" data-loading-link data-loading-message="Loading previous posts...">Previous</a>
+    {{/if}}
+    {{#if pagination.hasNext}}
+      <a href="{{pagination.nextHref}}" data-loading-link data-loading-message="Loading next posts...">Next</a>
+    {{/if}}
+  </div>
+</section>

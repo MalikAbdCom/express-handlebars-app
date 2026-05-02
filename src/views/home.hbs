@@ -1,0 +1,31 @@
+<section class="hero">
+  <div class="hero-copy">
+    <p class="eyebrow">Starter Template</p>
+    <h1>{{heading}}</h1>
+    <p class="lead">{{description}}</p>
+  </div>
+</section>
+
+<section class="content-section">
+  <div class="section-heading">
+    <h2>Featured Posts</h2>
+    <a href="/posts">Lihat semua post</a>
+  </div>
+  <div class="grid two-columns">
+    {{#each featuredPosts}}
+      {{> post-card}}
+    {{/each}}
+  </div>
+</section>
+
+<section class="content-section">
+  <div class="section-heading">
+    <h2>Featured Users</h2>
+    <a href="/users">Lihat semua user</a>
+  </div>
+  <div class="grid three-columns">
+    {{#each featuredUsers}}
+      {{> user-card}}
+    {{/each}}
+  </div>
+</section>
